@@ -1,7 +1,10 @@
 from langchain_ollama import ChatOllama
 
-llm = ChatOllama(model="llama3")
+llm = ChatOllama(
+    model="llama3",
+    temperature=0.2
+)
 
-response = llm.invoke("What is the capital of Maharashtra?")
+result = llm.invoke("Suggest a project name.")
 
-print(response.content)
+print(result.content)
